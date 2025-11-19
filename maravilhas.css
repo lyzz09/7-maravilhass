@@ -1,0 +1,18 @@
+body{
+    margin: 50px;
+    text-align: center;
+    font-size: 22px;
+    p{
+        text-align: left;
+    }
+
+   button{
+    background-color: rgb(51, 145, 189);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+   } 
+}

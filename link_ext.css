@@ -1,0 +1,31 @@
+body{
+    text-align: center;
+    margin: 50px;
+    font-size: 22px;
+    img{
+        text-align: center;
+    }
+    h1{
+        font-size: 22px;
+    }
+    p{
+        text-align: left;
+        font-size: 22px;
+    }
+    .p1{
+        text-align: left;
+        
+    }
+    h2{
+        font-size: 22px;
+        text-align: left;
+    }
+    ul{
+        text-align: left;
+    }
+    a{
+        text-decoration: none;
+        text-align: left;
+    }
+
+    }
